@@ -1,4 +1,5 @@
 import Link from "next/link"
+
 import {
   BlueskyIcon,
   GithubIcon,
@@ -6,6 +7,7 @@ import {
   XIcon,
   ZennIcon,
 } from "@/components/media-and-icons"
+
 import "@/styles/header.css"
 
 export function Header() {

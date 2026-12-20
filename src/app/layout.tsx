@@ -1,8 +1,10 @@
 import type { Metadata } from "next"
+
 import "@/styles/reset.css"
 import "@/styles/layout.css"
 import "@/styles/loading.css"
 import { PropsWithChildren } from "react"
+
 import { AnalyticsScript } from "@/components/google-analytics"
 import { Blackhole, Footer, Loading } from "@/components/layout"
 

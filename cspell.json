@@ -24,7 +24,18 @@
     "tseslint",
     "typecheck",
     "Zenn",
-    "turbopack"
+    "turbopack",
+    "oxfmt",
+    "oxlint",
+    "activedescendant",
+    "menuitemcheckbox",
+    "menuitemradio",
+    "nonconstructor",
+    "nonoctal",
+    "polyfillio",
+    "spinbutton",
+    "textnodes",
+    "treegrid"
   ],
   "ignorePaths": []
 }

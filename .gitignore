@@ -38,7 +38,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-.eslintcache
 
 # Playwright
 node_modules/
@@ -47,5 +46,3 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 
-# eslint
-eslint-typegen.d.ts
