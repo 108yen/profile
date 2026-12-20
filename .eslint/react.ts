@@ -16,7 +16,7 @@ export const reactConfig: Linter.Config = {
   },
   settings: {
     react: {
-      version: "detect",
+      version: "19.2",
     },
   },
 }
