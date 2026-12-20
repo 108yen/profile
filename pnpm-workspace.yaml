@@ -1,15 +1,14 @@
 packages:
   - .
 
-ignoredBuiltDependencies:
-  - esbuild
-  - sharp
+allowBuilds:
+  esbuild: false
+  lefthook: true
+  sharp: false
+  unrs-resolver: false
 
 minimumReleaseAge: 10080
 
 minimumReleaseAgeExclude:
   - next
   - "@next/env"
-
-onlyBuiltDependencies:
-  - lefthook
